@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ajit Bansode | Java Full Stack Developer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Fixed Profile Sidebar -->
+  <aside class="profile-sidebar">
+    <img src="image.jpeg" class="profile-img" alt="Ajit Bansode">
+    <h1>Ajit Bansode</h1>
+    <p>MCA Graduate | Java Full Stack Developer</p>
+
+    <div class="header-buttons">
+      <a href="Ajit_Bansode_Resume.pdf" download class="btn">Download Resume</a>
+      <button id="darkModeToggle" class="btn">Dark Mode</button>
+    </div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </aside>
+
+  <!-- Scrollable Content -->
+  <main class="content">
+
+    <section id="about" class="fade">
+      <h2>About Me</h2>
+      <p>
+        I am an MCA graduate and a Certified Java Full Stack Developer with strong skills
+        in Java, Spring Boot, HTML, CSS, JavaScript, and MySQL.
+      </p>
+    </section>
+
+    <section id="skills" class="fade">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div>Core and Advance Java</div>
+        <div>Spring Core</div>
+        <div>Spring Boot</div>
+        <div>Hibernate</div>
+        <div>JSP and Servlet</div>
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+        <div>React and Node.js</div>
+        <div>MySQL</div>
+        <div>Git & GitHub</div>
+      </div>
+    </section>
+
+    <section id="projects" class="fade">
+      <h2>Projects</h2>
+
+      <div class="project">
+        <h3>OutfitXpert (AI Virtual Try-On)</h3>
+        <div class="project-images">
+          <img src="formalcloth3.jpeg" onclick="openImg(this)">
+          <img src="formalcloth4.jpeg" onclick="openImg(this)">
+          <img src="formalcloth6.jpeg" onclick="openImg(this)">
+        </div>
+        <p>An AI-powered fashion web app that allows users to upload photos and try outfits virtually.</p>
+        <p><b>Technologies:</b> HTML, CSS, JavaScript, Python, Google Generative AI</p>
+      </div>
+
+      <div class="project">
+        <h3>Weather Website</h3>
+        <!-- ✅ FIXED -->
+        <img src="CurrentLocation.jpg" onclick="openImg(this)">
+        <img src="Search.jpg" onclick="openImg(this)">
+        <img src="Searchlocation2.jpg" onclick="openImg(this)">
+        <p>A responsive web application displaying real-time weather information for different cities using API.</p>
+        <p><b>Technologies:</b> HTML, CSS, JavaScript, Weather API</p>
+      </div>
+
+      <div class="project">
+        <h3>City Hub Nashik</h3>
+        <div class="project-images">
+          <img src="nsk1.jpeg" onclick="openImg(this)">
+          <img src="nsk2.jpeg" onclick="openImg(this)">
+          <img src="nsk3.jpeg" onclick="openImg(this)">
+          <img src="nsk4.jpeg" onclick="openImg(this)">
+          <img src="nsk5.jpeg" onclick="openImg(this)">
+          <img src="nsk6.jpeg" onclick="openImg(this)">
+          <img src="nsk7.jpeg" onclick="openImg(this)">
+        </div>
+        <p>City guide platform for Nashik covering tourist places, hotels, hospitals, colleges, and important locations.</p>
+        <p><b>Technologies:</b> HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="project">
+        <h3>OurNews</h3>
+        <div class="project-images">
+          <img src="on1.jpg" onclick="openImg(this)">
+          <img src="on2.jpg" onclick="openImg(this)">
+          <img src="on3.jpg" onclick="openImg(this)">
+        </div>
+        <p>News web application showing latest headlines and trending news categories with simple UI.</p>
+        <p><b>Technologies:</b> HTML, CSS, JavaScript, News API</p>
+      </div>
+
+      <div class="project">
+        <h3>WorldTrade</h3>
+        <!-- ✅ FIXED -->
+        <img src="TestSuti.png" onclick="openImg(this)">
+        <p>Web-based platform providing information about global trade, imports, exports, and market trends.</p>
+        <p><b>Technologies:</b> HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="project">
+        <h3>Automation of E-commerce Website</h3>
+        <div class="project-images">
+          <img src="atm.png" onclick="openImg(this)">
+          <img src="atm1.png" onclick="openImg(this)">
+          <img src="atm2.png" onclick="openImg(this)">
+          <img src="atm3.png" onclick="openImg(this)">
+        </div>
+        <p>Test automation project using Java, Selenium, TestNG, POM to automate e-commerce flows.</p>
+        <p><b>Technologies:</b> HTML, CSS, JavaScript</p>
+      </div>
+    </section>
+
+    <section id="education" class="fade">
+      <h2>Education</h2>
+      <div class="edu">
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p>Software Development & Web Technologies</p>
+      </div>
+      <div class="edu">
+        <h3>Bachelor of Computer Application (BBA-CA)</h3>
+        <p>Computer Application</p>
+      </div>
+    </section>
+
+    <section id="certifications" class="fade">
+      <h2>Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert-card"><img src="cert1.jpg" onclick="openImg(this)"><p>Core and Advance Java</p></div>
+        <div class="cert-card"><img src="cert2.jpg" onclick="openImg(this)"><p>Programming in Java</p></div>
+        <div class="cert-card"><img src="cert3.jpg" onclick="openImg(this)"><p>MySQL</p></div>
+        <div class="cert-card"><img src="cert.jpg" onclick="openImg(this)"><p>Advance C++</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="fade">
+      <h2>Contact Me</h2>
+      <div class="contact-box">
+        <p>Email: ajittbansode5@gmail.com</p>
+        <p>GitHub: https://github.com/ajitbansode5</p>
+        <p>LinkedIn: ajit-bansode-a11275236</p>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Ajit Bansode | All Rights Reserved
+    </footer>
+
+  </main>
+</div>
+
+<!-- Image Zoom Modal -->
+<div id="imgModal" class="img-modal">
+  <span class="close-modal" onclick="closeImg()">×</span>
+  <img id="modalImg" class="modal-content">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
